@@ -1,4 +1,4 @@
-# 【折腾笔记】VPS IPv4 被墙续篇：零成本启用原生 IPv6 搭建 Hysteria2 满血复活全指南
+# VPS IPv4 被墙后：零成本启用原生 IPv6 搭建 Hysteria2 满血复活全指南
 
 <img src="ipv6-hy2-cover.jpg" alt="IPv6搭配Hysteria2复活封面图" width="100%">
 

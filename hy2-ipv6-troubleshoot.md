@@ -1,4 +1,3 @@
-
 # 【折腾笔记】IPv6 + Hysteria2 搭建后连不上？从抓包到家庭网关的终极排坑实录
 
 <img src="cover-hy2-troubleshoot.jpg" alt="IPv6 Hysteria2 排坑封面图" width="100%">

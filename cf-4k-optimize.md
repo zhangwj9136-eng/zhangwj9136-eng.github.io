@@ -1,4 +1,4 @@
-# 【折腾笔记】告别晚高峰卡顿！Cloudflare 优选 IP 进阶与 4K 满速终极方案
+# 告别晚高峰卡顿！Cloudflare 优选 IP 进阶与 4K 满速终极方案
 
 <img src="cover-4k.jpg" alt="晚高峰4K加速封面图" width="100%">
 

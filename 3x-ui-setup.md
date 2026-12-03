@@ -113,4 +113,4 @@ bash <(curl -Ls https://githubusercontent.com)
 
 ---
 
-*如果日后不小心遇到源站 IP 被阻断无法直连，也完全不用慌——欢迎继续阅读本系列第二篇：《VPS IP 被墙先别扔！零成本套用 Cloudflare CDN“复活”并跑满 4K 实战全记录》(https://zhangwj9136-eng.github.io/vps-rescue.html)。*
+*如果日后不小心遇到源站 IP 被阻断无法直连，也完全不用慌——欢迎继续阅读本系列第[【第二篇】VPS IPv4 被墙先别扔！零成本套用 Cloudflare CDN“复活”并跑满 4K 实战全记录](https://zhangwj9136-eng.github.io/vps-rescue.html)*

@@ -1,7 +1,7 @@
 ```markdown
 # 【折腾笔记】IPv6 + Hysteria2 搭建后连不上？从抓包到家庭网关的终极排坑实录
 
-<img src="cover-ipv6-hy2.jpg" alt="IPv6 Hysteria2 排坑封面图" width="100%">
+<img src="cover-hy2-troubleshoot.jpg" alt="IPv6 Hysteria2 排坑封面图" width="100%">
 
 很多朋友在通过原生 IPv6 搭配 Hysteria2（Hy2）“复活”被墙 VPS 后，都会遇到同一个痛点：**服务端面板明明显示运行正常，可手机和电脑死活连不上、测速全红超时，甚至出现“出门 5G 秒连，回家连 Wi-Fi 就彻底瘫痪”的诡异情况。**
 

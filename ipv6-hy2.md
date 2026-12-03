@@ -36,7 +36,7 @@ sysctl -w net.ipv6.conf.default.disable_ipv6=0
 1. **进入 DNS 控制台：** 登录 Cloudflare 账号 ➔ 选择你的域名 ➔ 左侧菜单点击 **DNS -> 记录** ➔ 点击 **添加记录**。
 2. **添加 AAAA 记录：**
    - **类型：** `AAAA`
-   - **名称：** 填一个专门用于高速直连的子域名前缀（例如 `hy2`，完整域名即为 `hy2.example.com`）
+   - **名称：** 填一个专门用于高速直连的子域名前缀（例如 `xxx`，完整域名即为 `xxx.example.com`）
    - **IPv6 地址：** 粘贴第一步获取到的 VPS 原生 IPv6 地址。
    - **代理状态（关键！）：** **务必点灭小黄云，保持灰色“仅 DNS (DNS Only)”状态**（你原来登录 `3x-ui` 面板的域名继续保持橙色小黄云，两者双栈分工、互不干扰）。
 
@@ -47,7 +47,7 @@ sysctl -w net.ipv6.conf.default.disable_ipv6=0
 由于 `3x-ui` 面板已经安装好，无需部署任何独立服务端，直接调用面板内置的 Hysteria2 协议即可：
 
 ### 1. 确认或补签 TLS 证书
-Hysteria2 强制要求启用 TLS 加密，且证书必须覆盖刚才新建的 `hy2.example.com`：
+Hysteria2 强制要求启用 TLS 加密，且证书必须覆盖刚才新建的 `xxx.example.com`：
 - **情况 A（已签发泛域名证书）：** 如果你之前申请的是 `*.example.com` 泛域名证书，**无需任何额外操作**，直接看第 2 步。
 - **情况 B（补签证书）：** 如果之前只申请了单域名证书，在 SSH 终端输入 `x-ui` 调出菜单 ➔ 选择 **SSL 证书管理 -> Cloudflare SSL 证书** ➔ 填入 Cloudflare 邮箱与 API Token，直接签发一张 `*.example.com` 泛域名证书，面板会自动将其绑定为全局默认证书。
 
@@ -61,7 +61,7 @@ Hysteria2 强制要求启用 TLS 加密，且证书必须覆盖刚才新建的 `
 - **认证密码：** 保持面板默认生成的随机高强度密码
 - **伪装 (Masquerade)：** 选择 `proxy`，目标地址填 `https://www.bing.com`（完美抗主动探测）
 - **TLS 设置：** 开启 ➔ 展开证书栏，直接点击 **“设置面板证书（Set Cert from Panel）”** 按钮一键填入路径
-- **域名 (SNI)：** 填写关闭小黄云的直连域名 `hy2.example.com`
+- **域名 (SNI)：** 填写关闭小黄云的直连域名 `xxx.example.com`
 
 点击 **创建** 保存后，如果服务器开启了 `ufw` 防火墙，记得放行对应的 UDP 端口：
 
